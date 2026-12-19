@@ -1,3 +1,6 @@
+# Using This Bot
+The following document outlines how to use the bot, how to get the bot into a meeting, and more. Please read carefully as there are some specifics that matter to make this work.
+
 ## How it gets into a meeting
 
 Zoom requires three things:
