@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Changes in this fork</h1>
+<!--StartFragment--><html><head></head><body>
 <p>This fork of <a href="https://github.com/SafetyHelperProject/safety-helper">Safety Helper</a> has two code changes on top of the original. Both are on <code>main</code>. The tuned settings for our meeting live in <code>config.toml</code> on the server and are not part of the code.</p>
 <h2>1. Anchor name-spoof fix</h2>
 <p><strong>Problem:</strong> the bot decided someone was an Anchor or listed servant by their Zoom screen name. Anyone could copy that name (or something almost identical, like <code>Pat.S</code> or <code>PatS</code>) and be treated as a trusted person.</p>
